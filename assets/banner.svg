@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020" />
+      <stop offset="50%" stop-color="#111936" />
+      <stop offset="100%" stop-color="#1a103c" />
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.0" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.0" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Telemetry Waves (kept behind text) -->
+  <g opacity="0.75">
+    <path d="M0,220 Q150,160 300,220 T600,220 T900,220 T1200,220" fill="none" stroke="url(#waveGrad1)" stroke-width="2.5">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,220 Q150,160 300,220 T600,220 T900,220 T1200,220;
+                M0,220 Q150,270 300,220 T600,220 T900,220 T1200,220;
+                M0,220 Q150,160 300,220 T600,220 T900,220 T1200,220" />
+    </path>
+    <path d="M0,250 Q200,290 400,250 T800,250 T1200,250" fill="none" stroke="url(#waveGrad2)" stroke-width="2">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,250 Q200,290 400,250 T800,250 T1200,250;
+                M0,250 Q200,200 400,250 T800,250 T1200,250;
+                M0,250 Q200,290 400,250 T800,250 T1200,250" />
+    </path>
+  </g>
+
+  <!-- Subtle Animated Telemetry Nodes -->
+  <g>
+    <circle cx="160" cy="70" r="4" fill="#38bdf8" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1040" cy="85" r="5" fill="#a855f7" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="960" cy="260" r="3.5" fill="#34d399" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="240" cy="265" r="3.5" fill="#818cf8" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.75;0.2" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, never obscured) -->
+  <g transform="translate(600, 145)" text-anchor="middle">
+    <text x="0" y="0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Observability Developer Platform
+    </text>
+    <text x="0" y="42" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Internal Developer Portals &amp; Live Telemetry
+    </text>
+  </g>
+</svg>
