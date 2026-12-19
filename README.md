@@ -72,28 +72,28 @@ The global observability and internal developer portal (IDP) ecosystem represent
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Backstage](https://github.com/backstage/backstage)** <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Backstage](https://github.com/backstage/backstage)** <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source developer portal framework** (Apache 2.0) with a **Software Catalog** modeling entities, kinds, relations, specs, types, and annotations. **Catalog graph**: nodes are entities, edges are relations—ownership, dependency mapping, API exposure. **Plugin architecture**: extensive auth and catalog backend modules; Plugin Marketplace for discovery. **Human-governed metadata**: `catalog-info.yaml` files managed by teams—GitOps approach recommended. **Best for**: platform teams wanting a modular, extensible developer portal with a large open-source plugin ecosystem.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="GitHub_Stars"/></a>  
   **OpenTelemetry-native APM & observability platform** (Apache 2.0) unifying logs, metrics, and traces in a single ClickHouse-backed application. **Best for**: teams seeking an open-source, self-hosted Datadog/New Relic alternative with native OpenTelemetry support.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub_Stars"/></a>  
   **High-performance cloud-native observability platform** built in Rust for logs, metrics, traces, and RUM with low object-storage costs. **Best for**: teams wanting a lightweight, cost-efficient self-hosted observability backend.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** <a href="https://github.com/open-telemetry/opentelemetry-collector/stargazers"><img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** <a href="https://github.com/open-telemetry/opentelemetry-collector/stargazers"><img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Vendor-neutral telemetry pipeline** underlying OpenChoreo's observability plane and many commercial platforms. **Best for**: instrumentation and collection layer for any observability stack.
 
-- **[HyperDX](https://github.com/hyperdxio/hyperdx)** <a href="https://github.com/hyperdxio/hyperdx/stargazers"><img src="https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white" alt="GitHub stars"/></a>  
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** <a href="https://github.com/hyperdxio/hyperdx/stargazers"><img src="https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Open-source observability platform** unifying session replays, logs, traces, and metrics powered by ClickHouse. **Best for**: developer-first debugging with correlated frontend replays and backend traces.
 
-- **[OpenChoreo](https://github.com/openchoreo/openchoreo)** <a href="https://github.com/openchoreo/openchoreo/stargazers"><img src="https://img.shields.io/github/stars/openchoreo/openchoreo?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenChoreo](https://github.com/openchoreo/openchoreo)** <a href="https://github.com/openchoreo/openchoreo/stargazers"><img src="https://img.shields.io/github/stars/openchoreo/openchoreo?style=social&color=white" alt="GitHub_Stars"/></a>  
   **CNCF Sandbox project**—modular, open-source **Internal Developer Platform for Kubernetes**. **Observability as a core pillar**: observability plane collects logs, metrics, traces, and events; **Observer** follows hexagonal architecture with inbound APIs (portal, CLI, agents) and adapter APIs for storage backends (OpenSearch, OpenObserve, AWS X-Ray, Azure Application Insights, Google Cloud Trace). **Experience plane**: Backstage-based portal, CLI, IDE integrations, and **MCP servers** for AI agents. **Best for**: teams wanting an open-source IDP with observability built in and pluggable backends.
 
-- **[SigLens](https://github.com/siglens/siglens)** <a href="https://github.com/siglens/siglens/stargazers"><img src="https://img.shields.io/github/stars/siglens/siglens?style=social&color=white" alt="GitHub stars"/></a>  
+- **[SigLens](https://github.com/siglens/siglens)** <a href="https://github.com/siglens/siglens/stargazers"><img src="https://img.shields.io/github/stars/siglens/siglens?style=social&color=white" alt="GitHub_Stars"/></a>  
   **Ultra-efficient log management and observability database** designed as a low-cost alternative to Splunk. **Best for**: high-volume log ingestion with minimal storage overhead.
 
-- **[Perses](https://github.com/perses/perses)** <a href="https://github.com/perses/perses/stargazers"><img src="https://img.shields.io/github/stars/perses/perses?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Perses](https://github.com/perses/perses)** <a href="https://github.com/perses/perses/stargazers"><img src="https://img.shields.io/github/stars/perses/perses?style=social&color=white" alt="GitHub_Stars"/></a>  
   **CNCF sandbox dashboard tool** (Apache 2.0)—displays Prometheus metrics, Tempo traces, Loki logs, and Pyroscope profiling in one place. **Open specification for dashboards**: initiative to define standardized dashboard specification for interoperability. **GitOps-friendly**: SDKs (Golang, Cuelang), CI/CD libraries, static validation, native CLI—Dashboard-as-Code. **Best for**: teams wanting a GitOps-friendly, embeddable dashboard tool with an open specification.
 
 
