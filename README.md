@@ -1,6 +1,16 @@
-# Awesome-Observability-Developer-Platform
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Observability Developer Platform Banner" width="100%" />
+</p>
 
-## Top Observability Developer Platform Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔭 Awesome-Observability-Developer-Platform
+
+## 🚀 Top Observability Developer Platform Ecosystem
 
 
 
@@ -40,93 +50,51 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global observability and internal developer portal (IDP) ecosystem represents a **$20B+ combined market** growing rapidly as platform engineering and AI-assisted operations converge. While the **observability layer** is moderately consolidating around major suites (Datadog, Dynatrace, New Relic), the **developer portal & agent-context layer** remains **highly fragmented**, with open-source frameworks (Backstage, OpenChoreo) and specialized SaaS portals (Port, Cortex, OpsLevel) competing to become the primary control plane.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Key Focus & Best For | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Internal Developer Portal (IDP)](https://www.datadoghq.com/product/internal-developer-portal/)** | **First developer portal built on live observability data.** Software Catalog synced to live telemetry, Self-Service Actions, Scorecards, Engineering Reports, and incident Voice Interface. **Best for:** Datadog customers wanting a catalog reflecting actual production state. | Infrastructure starts at **$15/host/month** (billed annually); APM starts at **$31/host/month**. | **Free forever:** up to 5 hosts, core dashboards, 1-day metric retention. **Free trial:** 14-day full-suite trial. | **~$60B–$67B** market cap (~$4.3B TTM revenue) |
+| **[Dynatrace Developer Platform](https://www.dynatrace.com/)** | **Code-level observability across the SDLC.** Live Debugger, always-on profiling, Dynatrace Intelligence for AI-assisted delivery, and Backstage plugins. **Best for:** Dynatrace customers wanting code-level debugging and profiling in developer workflows. | Dynatrace Platform Subscription (DPS): Infrastructure **~$0.04/host-hour (~$29/host/mo)**; Full-Stack **~$0.01/GiB-hour (~$58/mo for 8 GiB host)**; Logs **~$0.20/GiB**. | **15-day free trial** (no permanent free tier), capped at **200,000 Davis Data Units (DDUs)**, ~381 1-min metrics, and limited RUM/synthetic properties. | **~$13B–$15B** market cap (~$2.18B TTM revenue) |
+| **[Grafana Cloud (gcx CLI)](https://github.com/grafana/gcx)** | **Observability as code & agent-aware terminal CLI.** Full observability lifecycle from terminal, pull/edit/push dashboards, alerts, SLOs, and checks as files. **Best for:** Teams wanting observability as code and agent-accessible Grafana Cloud primitives. | **Pro plan** starts at **$19/month** base + usage (Enterprise commitments start around $25,000/year). | **Free forever:** up to 3 active users, 10,000 active metric series, 50 GB logs, 50 GB traces, 50 GB profiles, 14-day retention, 500 k6 VUh, 100k API checks. | **$9B** valuation ($600M+ ARR) |
+| **[New Relic Ground Truth](https://newrelic.com/)** | **Telemetry, logs, traces, deployments, and alerts exposed via MCP.** Natural language to NRQL, deployment health analysis, and observability gap analysis in IDE. **Best for:** New Relic customers wanting AI agents in their IDE to access production context. | Usage-based beyond free tier starting at **$0.40/GB** ingested (Data Plus ~$0.60/GB). | **Free forever:** **100 GB/month** data ingest, 1 Full Platform User, and unlimited Basic Users (no credit card required). | **$6.5B** valuation (2023 take-private; ~$1B revenue) |
+| **[Sentry](https://docs.sentry.io/)** | **Error monitoring and performance platform.** Captures errors, logs, traces, replays, profiles, and metrics; Seer AI debugging, Autofix PRs, and MCP integration. **Best for:** Developers wanting error-first observability with AI-assisted debugging. | **Team plan** starts at **$26/month** (billed annually; $29/mo monthly) with 50k errors/mo; **Business plan** starts at **$80/month**. | **Free forever (Developer plan):** 1 user, 5,000 errors/mo, 5M spans/mo, 50 session replays/mo, 5 GB logs/metrics, 30-day retention (no overages). | **$3B** valuation ($128M+ est. ARR) |
+| **[Port](https://www.port.io/)** | **Internal developer portal & Agentic SDLC platform.** Context Lake, Software Catalog, Actions, AI Agents, Workflow Orchestrator, Scorecards, and Ocean open-source integrations. **Best for:** Platform engineers wanting a customizable IDP with AI agent support. | **Team/Basic** starts around **$30–$48/user/month** (billed annually; Enterprise ~$30k–$80k+/yr for ~100 engineers). | **Free forever** tier for small teams/evaluation with core catalog, limited users/seats, and restricted catalog entities. | **$800M** valuation (Dec 2025 Series C) |
+| **[Honeycomb](https://www.honeycomb.io/)** | **High-cardinality observability for engineers and AI agents.** Canvas AI copilot, Honeycomb MCP, Team Agents, and unified columnar store. **Best for:** Teams wanting high-cardinality investigation with AI-assisted workflows. | **Pro plan** starts at **$150/month** (scales up to 750M events/mo; ~$3.00 per additional million events). | **Free forever:** up to **20 million events/month**, 100M time-series data points, unlimited team seats/queries, and BubbleUp anomaly detection. | **$480M** valuation (~$27M–$44M est. ARR) |
+| **[Cortex](https://www.cortex.io/)** | **Engineering Operations Platform.** Single source of truth service catalog, automated governance/compliance, scorecards, and workflows. **Best for:** Organizations automating governance and compliance across a software catalog. | Per-seat annual contract; median ACV is **~$90,500/year** (custom quote). | **Guided POC / Free trial** via live demo tailored to org tech stack (no self-serve free tier). | **$470M** valuation (Sep 2024 Series C) |
+| **[OpsLevel](https://www.opslevel.com/)** | **Internal developer portal** with service catalog, scorecards, and ownership tracking. **Best for:** Teams wanting catalog and maturity tracking focused on service ownership. | Per-developer subscription starting around **$39/developer/month** (~$15k–$50k/yr for smaller teams; $100k–$300k+/yr enterprise). | **14- to 30-day guided POC / evaluation trial** via scheduled demo (no self-serve free tier). | **~$60M** est. valuation (Mar 2022 Series A) |
 
 
 
-- **[Datadog Internal Developer Portal (IDP)](https://www.datadoghq.com/product/internal-developer-portal/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **First developer portal built on live observability data**—launched June 2025 . **Software Catalog**: live system of record showing what software is running, who is responsible, and how it is performing—**automatically synced to live telemetry** collected in Datadog . **Self-Service Actions**: pre-built, pre-approved templates powered by App Builder and Workflow Automation for scaffolding services, provisioning infrastructure, or triggering remediation . **Scorecards**: out-of-the-box and custom pass/fail rules tracking reliability, security, observability, and cost standards . **Engineering Reports**: visibility into reliability, delivery performance, and compliance with personalized views for developers, team leads, and executives . **Incident response**: live engineering knowledge base brought into every incident—on-call engineers can query service owners, recent changes, and critical information hands-free via Voice Interface . **Best for**: Datadog customers wanting a catalog that reflects actual production state, not stale metadata.
+- **[Backstage](https://github.com/backstage/backstage)** <a href="https://github.com/backstage/backstage/stargazers"><img src="https://img.shields.io/github/stars/backstage/backstage?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source developer portal framework** (Apache 2.0) with a **Software Catalog** modeling entities, kinds, relations, specs, types, and annotations. **Catalog graph**: nodes are entities, edges are relations—ownership, dependency mapping, API exposure. **Plugin architecture**: extensive auth and catalog backend modules; Plugin Marketplace for discovery. **Human-governed metadata**: `catalog-info.yaml` files managed by teams—GitOps approach recommended. **Best for**: platform teams wanting a modular, extensible developer portal with a large open-source plugin ecosystem.
 
+- **[SigNoz](https://github.com/SigNoz/signoz)** <a href="https://github.com/SigNoz/signoz/stargazers"><img src="https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white" alt="GitHub stars"/></a>  
+  **OpenTelemetry-native APM & observability platform** (Apache 2.0) unifying logs, metrics, and traces in a single ClickHouse-backed application. **Best for**: teams seeking an open-source, self-hosted Datadog/New Relic alternative with native OpenTelemetry support.
 
+- **[OpenObserve](https://github.com/openobserve/openobserve)** <a href="https://github.com/openobserve/openobserve/stargazers"><img src="https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white" alt="GitHub stars"/></a>  
+  **High-performance cloud-native observability platform** built in Rust for logs, metrics, traces, and RUM with low object-storage costs. **Best for**: teams wanting a lightweight, cost-efficient self-hosted observability backend.
 
-- **[Dynatrace Developer Platform](https://www.dynatrace.com/)**  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** <a href="https://github.com/open-telemetry/opentelemetry-collector/stargazers"><img src="https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white" alt="GitHub stars"/></a>  
+  **Vendor-neutral telemetry pipeline** underlying OpenChoreo's observability plane and many commercial platforms. **Best for**: instrumentation and collection layer for any observability stack.
 
-  **Code-level observability across the SDLC**—from development through testing and into production . **Live Debugger**: capture full-stack debug data from any line of code directly from IDE or web interface; access real-time application state . **Always-on profiling**: granular memory allocations, continuous memory profiling, dynamic code execution time measurement, thread analysis . **AI-assisted delivery**: Dynatrace Intelligence delivers real-time code-level observability into developer tools and IDEs; equips AI agents with correlated runtime insight across environments . **Backstage integration**: Dynatrace plugins for Backstage display service-related problems, synthetic results, Kubernetes insights, and multi-environment support in software components . **Best for**: Dynatrace customers wanting code-level debugging and profiling integrated with their developer workflows.
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** <a href="https://github.com/hyperdxio/hyperdx/stargazers"><img src="https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white" alt="GitHub stars"/></a>  
+  **Open-source observability platform** unifying session replays, logs, traces, and metrics powered by ClickHouse. **Best for**: developer-first debugging with correlated frontend replays and backend traces.
 
+- **[OpenChoreo](https://github.com/openchoreo/openchoreo)** <a href="https://github.com/openchoreo/openchoreo/stargazers"><img src="https://img.shields.io/github/stars/openchoreo/openchoreo?style=social&color=white" alt="GitHub stars"/></a>  
+  **CNCF Sandbox project**—modular, open-source **Internal Developer Platform for Kubernetes**. **Observability as a core pillar**: observability plane collects logs, metrics, traces, and events; **Observer** follows hexagonal architecture with inbound APIs (portal, CLI, agents) and adapter APIs for storage backends (OpenSearch, OpenObserve, AWS X-Ray, Azure Application Insights, Google Cloud Trace). **Experience plane**: Backstage-based portal, CLI, IDE integrations, and **MCP servers** for AI agents. **Best for**: teams wanting an open-source IDP with observability built in and pluggable backends.
 
+- **[SigLens](https://github.com/siglens/siglens)** <a href="https://github.com/siglens/siglens/stargazers"><img src="https://img.shields.io/github/stars/siglens/siglens?style=social&color=white" alt="GitHub stars"/></a>  
+  **Ultra-efficient log management and observability database** designed as a low-cost alternative to Splunk. **Best for**: high-volume log ingestion with minimal storage overhead.
 
-- **[New Relic Ground Truth](https://newrelic.com/)**  
-
-  **Telemetry, logs, traces, deployments, and alerts exposed through open Model Context Protocol (MCP)** so AI agents can reason about the running system the same way they reason about source code . **No custom integration work**—developers ask in plain language from their editor and context comes to them . **Natural language to NRQL**: Ground Truth automatically translates questions like "Did my last deployment cause a performance regression?" into NRQL and executes the appropriate query through MCP . **Deployment health analysis**: Claude Code can ask "How did my last deployment perform?" and receive a full report pulling metrics, logs, traces, error rates, and alert history . **Observability gap analysis**: GitHub Copilot can identify missing APM, browser monitoring, and change tracking . **Best for**: New Relic customers wanting AI agents in their IDE to access production context without manual dashboard navigation.
-
-
-
-- **[Grafana Cloud (gcx CLI)](https://github.com/grafana/gcx)**  
-
-  **Public preview**—brings Grafana Cloud and Grafana Assistant directly into the terminal and agentic coding environments . **Full observability lifecycle from terminal**: instrumentation (wire OpenTelemetry, validate metrics/logs/traces flowing), alerting/SLOs/synthetics (generate alert rules, define SLOs, stand up synthetic probes), frontend/application/Kubernetes onboarding . **Everything as code**: pull dashboards, alerts, SLOs, and checks as files; edit locally with agent; push back . **Agent-aware**: auto-detects when driven by Claude Code, Cursor, or similar—drops spinners, truncation, and human-friendly noise (`GCX_AGENT_MODE=true` to force) . **Best for**: teams wanting observability as code and agent-accessible Grafana Cloud primitives from the terminal.
-
-
-
-- **[Honeycomb](https://www.honeycomb.io/)**  
-
-  **Observability platform built for engineers and AI agents**—rich production context and fast feedback loops for high-cardinality telemetry . **Canvas**: AI-assisted copilot for automated investigations—query in natural language, explore data interactively, collaborate in shared workspace . **Honeycomb MCP**: access observability data directly from IDE . **Team Agents**: proactive SRE work beyond incident response . **Unified data model**: logs, metrics, traces stored once with high-value relationships retained; purpose-built columnar store delivers sub-second query times . **OpenTelemetry**: 40+ programming languages supported . **Best for**: teams wanting high-cardinality investigation with AI-assisted workflows and a shared Canvas workspace.
-
-
-
-- **[Sentry](https://docs.sentry.io/)**  
-
-  **Error monitoring and performance platform**—captures errors, logs, traces, replays, profiles, and metrics, connected through distributed tracing . **Source code repository connection** unlocks suspect commits, Seer AI debugging (root cause analysis and Autofix PR generation), stack trace links, and readable stack traces . **Features**: alerts, uptime monitors, cron monitors, tracing, session replay, profiling, application metrics, feedback widget . **MCP integration**: debugging with MCP + Cursor, creating dashboards with agents . **Best for**: developers wanting error-first observability with AI-assisted debugging and code context.
-
-
-
-- **[Port](https://www.port.io/)**  
-
-  **Internal developer portal** with **Context Lake** (unify data from entire engineering ecosystem), **Software Catalog** (model SDLC data), **Actions** (standardize operations), **AI Agents** (build agents with defined goals, access, and tools), **Workflow Orchestrator** (automate responses to catalog events), **Scorecards** (monitor quality, security, compliance), **Interface Designer** (custom stakeholder views), and granular **Access Controls** . **Open-source foundation**: Ocean framework for integrations; custom integration provides no-code interface for connecting any tool . **Best for**: platform engineers wanting a customizable IDP with AI agent support and no-code integration building.
-
-
-
-- **[Cortex](https://www.cortex.io/)**  
-
-  **Engineering Operations Platform**—evolved from internal developer portal to end-to-end platform orchestrating workflows, enforcing standards, and providing engineering leader data . **H&R Block case study**: removed manual reporting effort of seven Program Managers; centralized service data as single source of truth; codified governance and compliance in Cortex for continuous background enforcement; dramatically reduced MTTR—non-critical incidents resolved in hours instead of days . **Best for**: organizations wanting to automate governance and compliance workflows across a software catalog.
-
-
-
-- **[OpsLevel](https://www.opslevel.com/)**  
-
-  **Internal developer portal** with service catalog, scorecards, and ownership tracking. **Best for**: teams wanting catalog and maturity tracking with a focus on service ownership.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Backstage](https://github.com/backstage/backstage)**  
-
-  **Open-source developer portal framework** (Apache 2.0) with a **Software Catalog** modeling entities, kinds, relations, specs, types, and annotations . **Catalog graph**: nodes are entities, edges are relations—ownership, dependency mapping, API exposure . **Plugin architecture**: extensive auth and catalog backend modules; Plugin Marketplace for discovery . **Human-governed metadata**: catalog-info YAML files managed by teams—GitOps approach recommended . **Best for**: platform teams wanting a modular, extensible developer portal with a large open-source plugin ecosystem.
-
-
-
-- **[OpenChoreo](https://github.com/openchoreo/openchoreo)**  
-
-  **CNCF Sandbox project**—modular, open-source **Internal Developer Platform for Kubernetes** . **Observability as a core pillar**: observability plane collects logs, metrics, traces, and events; **Observer** follows hexagonal architecture with inbound APIs (portal, CLI, agents) and adapter APIs for storage backends (OpenSearch, OpenObserve, AWS X-Ray, Azure Application Insights, Google Cloud Trace) . **OpenTelemetry Collector** powers distributed tracing—tail sampling, label enrichment mapping spans back to project/component/environment . **Experience plane**: Backstage-based portal, CLI, IDE integrations, and **MCP servers** for AI agents . **Best for**: teams wanting an open-source IDP with observability built in and pluggable backends.
-
-
-
-- **[Perses](https://github.com/perses/perses)**  
-
-  **CNCF sandbox dashboard tool** (Apache 2.0)—displays Prometheus metrics, Tempo traces, Loki logs, and Pyroscope profiling in one place . **Open specification for dashboards**: initiative to define standardized dashboard specification for interoperability . **Integrability**: npm packages to embed panels and dashboards into your own UIs . **Extensibility**: multiple plugin kinds . **GitOps-friendly**: SDKs (Golang, Cuelang), CI/CD libraries, static validation, native CLI—Dashboard-as-Code . **Kubernetes-native**: dashboard definitions deployable into application namespaces via CRDs . **Best for**: teams wanting a GitOps-friendly, embeddable dashboard tool with an open specification.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Backstage Dynatrace Plugin** — integrates Dynatrace observability and security data into Backstage software components with smart deep links . **Best for**: Backstage users wanting live Dynatrace data in their catalog.
-
-- **OpenTelemetry Collector** — vendor-neutral telemetry pipeline underlying OpenChoreo's observability plane and many commercial platforms . **Best for**: instrumentation and collection layer for any observability stack.
+- **[Perses](https://github.com/perses/perses)** <a href="https://github.com/perses/perses/stargazers"><img src="https://img.shields.io/github/stars/perses/perses?style=social&color=white" alt="GitHub stars"/></a>  
+  **CNCF sandbox dashboard tool** (Apache 2.0)—displays Prometheus metrics, Tempo traces, Loki logs, and Pyroscope profiling in one place. **Open specification for dashboards**: initiative to define standardized dashboard specification for interoperability. **GitOps-friendly**: SDKs (Golang, Cuelang), CI/CD libraries, static validation, native CLI—Dashboard-as-Code. **Best for**: teams wanting a GitOps-friendly, embeddable dashboard tool with an open specification.
 
 
 
@@ -134,7 +102,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -152,7 +120,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -170,9 +138,18 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-Developer-Platform&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-Developer-Platform&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-Developer-Platform&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-Developer-Platform&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Observability Developer Platform**! 🙌 If you found this curated list helpful, please consider **starring ⭐**, **forking 🍴**, and **sharing 🔗** this repository with your team and community.
+
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
+
 ---
-
-
 
 **Made for platform engineers, developers, and architects evaluating observability developer platforms and internal developer portal infrastructure.**  
 
